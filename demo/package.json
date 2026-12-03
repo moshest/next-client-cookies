@@ -26,11 +26,11 @@
     "typescript": "^5.6.0"
   },
   "overrides": {
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.8"
   },
   "pnpm": {
     "overrides": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.8"
     }
   }
 }

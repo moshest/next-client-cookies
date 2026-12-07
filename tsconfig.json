@@ -1,7 +1,6 @@
 {
   "extends": "@neuledge/tsconfig/base.json",
   "compilerOptions": {
-    "baseUrl": "src",
     "rootDir": "src",
     "outDir": "dist",
     "skipLibCheck": true

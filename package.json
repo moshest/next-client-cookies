@@ -47,14 +47,20 @@
     "react": ">= 16.8.0"
   },
   "devDependencies": {
-    "@neuledge/eslint-config": "^1.1.1",
+    "@eslint/js": "^10.0.1",
     "@neuledge/tsconfig": "^3.0.0",
     "@swc/core": "^1.16.22",
     "@types/js-cookie": "^3.0.3",
     "@types/node": "^26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^8.46.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-import-x": "4.18.0",
+    "eslint-plugin-jest": "^29.17.2",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-unicorn": "^80.0.0",
+    "globals": "^17.12.0",
     "husky": "^8.0.3",
     "lint-staged": "^13.2.3",
     "next": "16.5.0",
@@ -64,7 +70,8 @@
     "rimraf": "^5.0.1",
     "tsc-alias": "^1.9.12",
     "tsup": "^8.5.1",
-    "typescript": "^5.1.6"
+    "typescript": "^5.1.6",
+    "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
     "js-cookie": "^3.0.7"

@@ -69,7 +69,7 @@
     "react-dom": "^19.3.1",
     "rimraf": "^6.1.4",
     "tsc-alias": "^1.9.12",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0"
   },
@@ -93,7 +93,7 @@
       "picomatch@^2.0.0": "2.3.2",
       "rollup": "4.64.6",
       "source-map-js": "1.2.2",
-      "tsup@8.5.1>esbuild": "0.28.1",
+      "tsup@9.0.0>esbuild": "0.28.2",
       "yaml": "2.9.1"
     }
   }

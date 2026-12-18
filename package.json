@@ -67,7 +67,7 @@
     "prettier": "^3.10.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "rimraf": "^5.0.1",
+    "rimraf": "^6.1.4",
     "tsc-alias": "^1.9.12",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",

@@ -1,5 +1,6 @@
 /**
- * typescript-eslint 8.x hard-throws at load time on TypeScript >= 7:
+ * typescript-eslint 8.x does not support TypeScript >= 7 — since 8.76 it
+ * warns about this by default rather than throwing:
  *
  *   typescript-eslint/dist/index.js: "typescript-eslint does not support TS 7.0."
  *
@@ -8,7 +9,7 @@
  * `@typescript/typescript6` (the shim recommended in the TypeScript 7.0
  * announcement). This hook gives ONLY the typescript-eslint packages that
  * shim, in place of their `typescript` peer; the project's own direct
- * `typescript` dependency stays at 7.0.2 for `tsc`.
+ * `typescript` dependency stays on the 7.x line for `tsc`.
  */
 const TS6 = 'npm:@typescript/typescript6@6.0.2';
 

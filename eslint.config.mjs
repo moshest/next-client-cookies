@@ -7,7 +7,7 @@ import importX from 'eslint-plugin-import-x';
 import eslintConfigPrettier from 'eslint-config-prettier/flat';
 import globals from 'globals';
 
-// Rules added by the current (ESLint 10 / typescript-eslint 8 / unicorn 80)
+// Rules added by the current (ESLint 10 / typescript-eslint 8 / unicorn 81)
 // recommended presets that were not enabled by the ESLint 8 baseline. They are
 // kept off so this flat-config migration does not silently expand lint policy.
 const disabledPresetRules = {
@@ -42,6 +42,7 @@ const disabledPresetRules = {
     "unicorn/name-replacements": 'off',
     "unicorn/no-accessor-recursion": 'off',
     "unicorn/no-accidental-bitwise-operator": 'off',
+    "unicorn/no-adjacent-block-comments": 'off',
     "unicorn/no-anonymous-default-export": 'off',
     "unicorn/no-array-concat-in-loop": 'off',
     "unicorn/no-array-fill-with-reference-type": 'off',
@@ -97,6 +98,7 @@ const disabledPresetRules = {
     "unicorn/no-leading-empty-lines": 'off',
     "unicorn/no-loop-iterable-mutation": 'off',
     "unicorn/no-magic-array-flat-depth": 'off',
+    "unicorn/no-magic-escape-sequences": 'off',
     "unicorn/no-mismatched-map-key": 'off',
     "unicorn/no-misrefactored-assignment": 'off',
     "unicorn/no-multiple-promise-resolver-calls": 'off',
@@ -203,10 +205,12 @@ const disabledPresetRules = {
     "unicorn/prefer-iterator-zip": 'off',
     "unicorn/prefer-location-assign": 'off',
     "unicorn/prefer-map-from-entries": 'off',
+    "unicorn/prefer-map-get": 'off',
     "unicorn/prefer-math-abs": 'off',
     "unicorn/prefer-math-constants": 'off',
     "unicorn/prefer-math-min-max": 'off',
     "unicorn/prefer-minimal-ternary": 'off',
+    "unicorn/prefer-named-character-references": 'off',
     "unicorn/prefer-number-coercion": 'off',
     "unicorn/prefer-number-is-safe-integer": 'off',
     "unicorn/prefer-object-define-properties": 'off',
@@ -233,6 +237,7 @@ const disabledPresetRules = {
     "unicorn/prefer-single-replace": 'off',
     "unicorn/prefer-smaller-scope": 'off',
     "unicorn/prefer-split-limit": 'off',
+    "unicorn/prefer-string-coercion": 'off',
     "unicorn/prefer-string-match-all": 'off',
     "unicorn/prefer-string-pad-start-end": 'off',
     "unicorn/prefer-string-raw": 'off',
